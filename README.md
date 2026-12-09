@@ -32,3 +32,9 @@
 ### Timeline:
 - This week - Assembly and code tweaks.
 - Next week (Presentation week) - Last touches + presentation info.
+
+## Final touches:
+- Get something done for the presentation aspect of the grade.
+- Make absolutely sure the code both fully functions and autoruns.
+- Get the USB terminal built.
+- MPU5060 housing (easier control handling).
